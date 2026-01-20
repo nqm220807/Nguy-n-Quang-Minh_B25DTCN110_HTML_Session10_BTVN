@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== HEADER ===== */
+header div {
+    position: relative;
+    height: 550px;
+    overflow: hidden;
+}
+
+header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+header nav {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+/* ===== ROW LAYOUT ===== */
+.row1, .row2 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+/* ===== CELL ===== */
+.cell {
+    position: relative;
+    width: 250px;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.cell img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+/* Text nằm trong ảnh */
+.cell h3, .cell p {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    text-align: center;
+    width: 90%;
+}
+
+.cell h3 {
+    top: 40%;
+    font-size: 18px;
+}
+
+.cell p {
+    top: 55%;
+    font-size: 14px;
+}
+
+/* ===== FORM ===== */
+form {
+    background: #b30000;
+    padding: 50px 20px;
+    margin-top: 80px;
+    text-align: center;
+}
+
+form h2 {
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Các hàng input */
+form > div {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+/* Input + select */
+form input, form select {
+    width: 220px;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+</style>
+<body>
+    <header>
+        <div>
+            <img src="./labelle.jfif" alt="">
+        </div>
+        <nav>
+            <h1>Đặt Bàn Tại La Belle Époque</h1>
+            <p>Trải nghiệm không gian Fine Dinning sang trọng và dịch vụ hoàn hảo.</p>
+        </nav>
+    </header>
+    <div class="row1">
+        <nav class="cell">
+            <img src="./main.jfif" alt="">
+            <h3>Không gian chính</h3>
+            <p>Sang trọng với ánh sáng ấm áp</p>
+        </nav>
+        <nav class="cell">
+            <img src="./bantiec.jfif" alt="">
+            <h3>Bàn Tiệc Tinh Tế</h3>
+            <p>Bộ đồ ăn cao cấp và bố trí hoàn hảo</p>
+        </nav>
+        <nav class="cell">
+            <img src="./monan.jfif" alt="">
+            <h3>Món Ăn Nghệ Thuật</h3>
+            <p>Plating đỉnh cao từ đầu bếp</p>
+        </nav>
+        <nav class="cell">
+            <img src="./caocap.jfif" alt="">
+            <h3>Món Chính Cao Cấp</h3>
+            <p>Nguyên liệu tươi và sáng tạo</p>
+        </nav>
+    </div>
+    <div class="row2">
+        <nav class="cell">
+            <img src="./langman.jfif" alt="">
+            <h3>Bàn Ăn Lãng Mạn</h3>
+            <p>Nến, hoa và không khí riêng tư</p>
+        </nav>
+        <nav class="cell">
+            <img src="./bepmo.jfif" alt="">
+            <h3>Bếp Mở Hiện Đại</h3>
+            <p>Xem đầu bếp chế biến trực tiếp</p>
+        </nav>
+        <nav class="cell">
+            <img src="./trangmieng.jfif" alt="">
+            <h3>Món Tráng Miệng Tinh Tế</h3>
+            <p>Elite flowers và plating nghệ thuật</p>
+        </nav>
+    </div>
+    <form action="">
+        <h2>Đặt Bàn Ngay Hôm Nay</h2>
+        <div>
+            <input type="text" name="name" id="name" placeholder="Họ và tên" required>
+            <input type="number" name="number" id="number" placeholder="Số điện thoại" required>
+            <input type="email" id="email" name="email" placeholder="Email" required>
+        </div>
+        <div>
+            <input type="date" name="date" id="date">
+            <input type="time" name="time" id="time">
+            <select name="count" id="count">
+                <option value="soluong">Số lượng khách</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+            </select>
+        </div>
+    </form>
+</body>
+</html>
